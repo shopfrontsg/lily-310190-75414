@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lily Repair Services – Your trusted local repair shop in Singapore. Quality repairs, honest service.">
+  <meta property="og:title" content="Lily – Repair Services Singapore">
+  <meta property="og:description" content="Reliable repair services at great prices. Visit Lily at great, 01-55, Singapore 310190.">
+  <title>Lily – Repair Services Singapore</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      font-size: 17px;
+      color: #1e2a3a;
+      background: #f4f7fb;
+      line-height: 1.7;
+    }
+
+    /* ── COLOURS ── */
+    :root {
+      --blue:    #1a5fa8;
+      --blue-dk: #134d8c;
+      --blue-lt: #e8f1fb;
+      --grey:    #4a5568;
+      --grey-lt: #f0f4f8;
+      --white:   #ffffff;
+      --accent:  #2d8cf0;
+      --border:  #d0dce8;
+      --shadow:  0 4px 20px rgba(26,95,168,0.10);
+    }
+
+    /* ── LAYOUT ── */
+    .container {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ── NAV ── */
+    nav {
+      background: var(--blue);
+      padding: 16px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(26,95,168,0.25);
+    }
+    nav .nav-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    nav .brand {
+      color: var(--white);
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+    }
+    nav .nav-cta {
+      background: var(--white);
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 8px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      transition: background 0.2s, color 0.2s;
+    }
+    nav .nav-cta:hover { background: var(--blue-lt); }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, var(--blue-dk) 0%, var(--accent) 100%);
+      color: var(--white);
+      padding: 72px 20px 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 280px; height: 280px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 50%;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -80px; left: -50px;
+      width: 220px; height: 220px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .hero-icon {
+      font-size: 3.2rem;
+      margin-bottom: 18px;
+      display: block;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 8vw, 3.4rem);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 14px;
+      line-height: 1.15;
+    }
+    .hero p {
+      font-size: clamp(1rem, 3.5vw, 1.2rem);
+      opacity: 0.92;
+      max-width: 520px;
+      margin: 0 auto 32px;
+    }
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #25d366;
+      color: var(--white);
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 15px 34px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 6px 24px rgba(37,211,102,0.35);
+      transition: transform 0.18s, box-shadow 0.18s;
+    }
+    .btn-whatsapp:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(37,211,102,0.45);
+    }
+
+    /* ── SECTION BASE ── */
+    section {
+      padding: 60px 0;
+    }
+    section:nth-child(even) { background: var(--white); }
+    section:nth-child(odd)  { background: var(--grey-lt); }
+    .section-label {
+      display: inline-block;
+      background: var(--blue-lt);
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 50px;
+      margin-bottom: 12px;
+    }
+    h2 {
+      font-size: clamp(1.55rem, 5vw, 2rem);
+      font-weight: 800;
+      color: #1a2537;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+    .sub {
+      color: var(--grey);
+      margin-bottom: 36px;
+      font-size: 1rem;
+    }
+
+    /* ── ABOUT ── */
+    .about-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: var(--shadow);
+      border-left: 5px solid var(--blue);
+    }
+    .about-card p {
+      color: var(--grey);
+      font-size: 1.05rem;
+      line-height: 1.85;
+    }
+    .about-card .about-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .about-card .chip {
+      background: var(--blue-lt);
+      color: var(--blue);
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 6px 16px;
+      border-radius: 50px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ── SERVICES ── */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+      border-top: 4px solid var(--blue);
+      transition: transform 0.18s, box-shadow 0.18s;
+      text-align: center;
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 32px rgba(26,95,168,0.15);
+    }
+    .service-card .s-icon {
+      width: 52px; height: 52px;
+      background: var(--blue-lt);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 16px;
+      font-size: 1.4rem;
+      color: var(--blue);
+    }
+    .service-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #1a2537;
+      margin-bottom: 6px;
+    }
+    .service-card .price {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--blue);
+    }
+    .no-services-note {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      text-align: center;
+      color: var(--grey);
+    }
+    .no-services-note i {
+      font-size: 2.4rem;
+      color: var(--border);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    /* ── HOURS ── */
+    .hours-card {
+      background: var(--white);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .hours-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 26px;
+      border-bottom: 1px solid var(--border);
+      gap: 12px;
+    }
+    .hours-row:last-child { border-bottom: none; }
+    .hours-row.today { background: var(--blue-lt); }
+    .hours-row .day-name {
+      font-weight: 600;
+      font-size: 0.98rem;
+      color: #1a2537;
+      min-width: 110px;
+    }
+    .hours-row .time-val {
+      font-size: 0.95rem;
+      color: var(--grey);
+      font-weight: 500;
+    }
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 50px;
+    }
+    .badge-open  { background: #d1fae5; color: #065f46; }
+    .badge-closed{ background: #fee2e2; color: #991b1b; }
+
+    /* ── LOCATION ── */
+    .location-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    .location-info {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+    }
+    .location-info .addr-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .location-info .addr-line i {
+      color: var(--blue);
+      font-size: 1.1rem;
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+    .location-info .addr-line span {
+      font-size: 1rem;
+      color: var(--grey);
+      line-height: 1.6;
+    }
+    .map-wrap {
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      height: 280px;
+    }
+    .map-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    /* ── CONTACT ── */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .contact-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 30px 26px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+    .contact-card .c-icon {
+      width: 58px; height: 58px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 16px;
+      font-size: 1.5rem;
+    }
+    .c-icon.wa  { background: #d1fae5; color: #065f46; }
+    .c-icon.ph  { background: var(--blue-lt); color: var(--blue); }
+    .contact-card h3 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #8a9ab0;
+      margin-bottom: 8px;
+    }
+    .contact-card a {
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 1.05rem;
+      text-decoration: none;
+    }
+    .contact-card a:hover { text-decoration: underline; }
+    .btn-wa-lg {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: #25d366;
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 13px 28px;
+      border-radius: 50px;
+      text-decoration: none;
+      margin-top: 14px;
+      transition: transform 0.18s, box-shadow 0.18s;
+      box-shadow: 0 4px 18px rgba(37,211,102,0.3);
+    }
+    .btn-wa-lg:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 26px rgba(37,211,102,0.4);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #1a2537;
+      color: #8a9ab0;
+      text-align: center;
+      padding: 32px 20px;
+      font-size: 0.88rem;
+      line-height: 1.9;
+    }
+    footer strong { color: var(--white); }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer a:hover { text-decoration: underline; }
+
+    /* ── RESPONSIVE ── */
+    @media (min-width: 680px) {
+      .location-wrap {
+        grid-template-columns: 1fr 1fr;
+      }
+      .map-wrap { height: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#hero" class="brand"><i class="fas fa-wrench" style="margin-right:8px;opacity:0.85;"></i>Lily</a>
+      <a href="https://wa.me/6591235657" target="_blank" rel="noopener" class="nav-cta">
+        <i class="fab fa-whatsapp"></i> WhatsApp Us
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <span class="hero-icon">🔧</span>
+      <h1>Lily</h1>
+      <p>Your trusted neighbourhood repair specialist — fast, reliable, and honest service every time.</p>
+      <a href="https://wa.me/6591235657" target="_blank" rel="noopener" class="btn-whatsapp">
+        <i class="fab fa-whatsapp" style="font-size:1.2rem;"></i>
+        Chat With Us on WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label">About Us</div>
+      <h2>We Fix It Right, First Time</h2>
+      <p class="sub">A little about Lily</p>
+      <div class="about-card">
+        <p>
+          Lily is your go-to repair shop tucked right in the heart of the neighbourhood. We take pride in delivering quality workmanship with a personal touch — treating every job, big or small, with the same level of care and attention. Whether you need a quick fix or a thorough overhaul, our experienced team is here to help you get things working again without the fuss.
+        </p>
+        <div class="about-highlights">
+          <span class="chip"><i class="fas fa-shield-halved"></i> Reliable Service</span>
+          <span class="chip"><i class="fas fa-clock"></i> Fast Turnaround</span>
+          <span class="chip"><i class="fas fa-hand-holding-heart"></i> Honest Pricing</span>
+          <span class="chip"><i class="fas fa-star"></i> Quality Guaranteed</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-label">What We Do</div>
+      <h2>Our Services</h2>
+      <p class="sub">Here's how we can help you</p>
+      <div class="no-services-note">
+        <i class="fas fa-screwdriver-wrench"></i>
+        <p style="font-weight:600;font-size:1.05rem;color:#1a2537;margin-bottom:6px;">Full Range of Repair Services</p>
+        <p>We offer a wide variety of repair services. <a href="https://wa.me/6591235657" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700;">WhatsApp us</a> to enquire about your specific needs and we'll be happy to assist!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPENING HOURS -->
+  <section id="hours">
+    <div class="container">
+      <div class="section-label">Opening Hours</div>
+      <h2>When We're Open</h2>
+      <p class="sub">We're here to serve you 6 days a week</p>
+      <div class="hours-card">
+
+        <div class="hours-row">
+          <span class="day-name"><i class="far fa-calendar-days" style="margin-right:8px;color:var(--blue);"></i>Monday</span>
+          <span class="time-val">08:00 – 20:00</span>
+          <span class="badge badge-open">Open</span>
+        </div>
+
+        <div class="hours-row">
+          <span class="day-name"><i class="far fa-calendar-days" style="margin-right:8px;color:var(--blue);"></i>Tuesday</span>
+          <span class="time-val">08:00 – 20:00</span>
+          <span class="badge badge-open">Open</span>
+        </div>
+
+        <div class="hours-row">
+          <span class="day-name"><i class="far fa-calendar-days" style="margin-right:8px;color:var(--blue);"></i>Wednesday</span>
+          <span class="time-val">08:00 – 20:00</span>
+          <span class="badge badge-open">Open</span>
+        </div>
+
+        <div class="hours-row">
+          <span class="day-name"><i class="far fa-calendar-days" style="margin-right:8px;color:var(--blue);"></i>Thursday</span>
+          <span class="time-val">08:00 – 20:00</span>
+          <span class="badge badge-open">Open</span>
+        </div>
+
+        <div class="hours-row">
+          <span class="day-name"><i class="far fa-calendar-days" style="margin-right:8px;color:var(--blue);"></i>Friday</span>
+          <span class="time-val">08:00 – 20:00</span>
+          <span class="badge badge-open">Open</span>
+        </div>
+
+        <div class="hours-row">
+          <span class="day-name"><i class="far fa-calendar-days" style="margin-right:8px;color:var(--blue);"></i>Saturday</span>
+          <span class="time-val">09:00 – 18:00</span>
+          <span class="badge badge-open">Open</span>
+        </div>
+
+        <div class="hours-row">
+          <span class="day-name"><i class="far fa-calendar-days" style="margin-right:8px;color:#cbd5e0;"></i>Sunday</span>
+          <span class="time-val" style="color:#cbd5e0;">—</span>
+          <span class="badge badge-closed">Closed</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="location">
+    <div class="container">
+      <div class="section-label">Find Us</div>
+      <h2>Our Location</h2>
+      <p class="sub">Come visit us — we'd love to see you</p>
+      <div class="location-wrap">
+        <div class="location-info">
+          <div class="addr-line">
+            <i class="fas fa-location-dot"></i>
+            <span>
+              <strong style="color:#1a2537;display:block;margin-bottom:2px;">Lily</strong>
+              great, #01-55<br>
+              Singapore 310190
+            </span>
+          </div>
+          <div class="addr-line">
+            <i class="fas fa-phone"></i>
+            <span><a href="tel:+6591235657" style="color:var(--blue);font-weight:600;">+65 9123 5657</a></span>
+          </div>
+          <div class="addr-line">
+            <i class="fab fa-whatsapp" style="color:#25d366;"></i>
+            <span>
+              <a href="https://wa.me/6591235657" target="_blank" rel="noopener" style="color:#25d366;font-weight:600;">
+                Chat on WhatsApp
+              </a>
+            </span>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <iframe
+            src="https://maps.google.com/maps?q=great+01-55+Singapore+310190&output=embed"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Lily location map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label">Get In Touch</div>
+      <h2>Contact Us</h2>
+      <p class="sub">We're just a message or call away</p>
+      <div class="contact-grid">
+
+        <div class="contact-card">
+          <div class="c-icon wa">
+            <i class="fab fa-whatsapp"></i>
+          </div>
+          <h3>WhatsApp</h3>
+          <a href="https://wa.me/6591235657" target="_blank" rel="noopener">+65 9123 5657</a><br>
+          <a href="https://wa.me/6591235657" target="_blank" rel="noopener" class="btn-wa-lg">
+            <i class="fab fa-whatsapp"></i> Message Us
+          </a>
+        </div>
+
+        <div class="contact-card">
+          <div class="c-icon ph">
+            <i class="fas fa-phone"></i>
+          </div>
+          <h3>Phone</h3>
+          <a href="tel:+6591235657">+65 9123 5657</a><br>
+          <p style="color:var(--grey);font-size:0.9rem;margin-top:10px;">Mon–Fri: 8am – 8pm<br>Sat: 9am – 6pm</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>Lily</strong></p>
+    <p>great, #01-55, Singapore 310190</p>
+    <p><a href="tel:+6591235657">+65 9123 5657</a></p>
+    <p style="margin-top:12px;">© 2026 Lily. All rights reserved. Proudly listed on <a href="https://shopfront.sg" target="_blank" rel="noopener">ShopFront SG</a>.</p>
+  </footer>
+
+</body>
+</html>
